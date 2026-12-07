@@ -30,26 +30,26 @@ export const resultCategories: { id: ResultCategory; label: Record<Locale, strin
 
 export const resultsData: ResultCaseItem[] = [
   {
-    id: 'experiencia-relleno-labios',
+    id: 'experiencia-eliminacion-arrugas',
     order: 1,
     category: 'facial',
     isFeatured: true,
     isPublished: true,
-    isProvisional: false,
-    hasPatientConsent: true,
+    isProvisional: true,
+    hasPatientConsent: false,
     beforeImage: null,
     afterImage: null,
     coverImage: null,
-    placeholderImage: assets.results.lipsExperience,
+    placeholderImage: { ...assets.results.lipsExperience, isProvisionalMock: true, alt: { es: 'Imagen ilustrativa provisional de labios', en: 'Provisional illustrative lip image' } },
     instagramUrl: siteConfig.instagramUrl,
     date: null,
     name: {
-      es: 'Relleno de labios',
-      en: 'Lip enhancement',
+      es: 'Eliminación de arrugas',
+      en: 'Wrinkle reduction',
     },
     description: {
-      es: 'Definición, hidratación y volumen sutil con ácido hialurónico, respetando la armonía y expresión natural de tu rostro.',
-      en: 'Subtle definition, hydration, and volume with hyaluronic acid while preserving your natural facial harmony.',
+      es: 'Tratamiento orientado a suavizar líneas de expresión y arrugas, preservando la naturalidad del rostro.',
+      en: 'Treatment focused on softening expression lines and wrinkles while preserving facial naturalness.',
     },
   },
   {
