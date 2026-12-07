@@ -15,8 +15,8 @@ export const en: TranslationDictionary = {
   },
   hero: {
     kicker: 'AESTHETIC MEDICINE · CÓRDOBA',
-    titleLine1: 'The best version of you.',
-    titleLine2: 'Without stopping being you.',
+    titleLine1: 'We care for your aesthetics,',
+    titleLine2: 'but above all your health.',
     slogan: 'We care for your aesthetics, but above all your health.',
     description:
       'At KUPER Medicina Estética we provide personalized treatments, medical judgment, and trustworthy care.',
