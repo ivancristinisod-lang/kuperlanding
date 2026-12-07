@@ -16,14 +16,14 @@ export function FeaturedResult({ item }: FeaturedResultProps) {
 
   if (item.id === 'experiencia-eliminacion-arrugas' && item.placeholderImage) {
     return (
-      <article className="relative isolate h-full min-h-[340px] sm:min-h-[380px] rounded-2xl overflow-hidden border border-[#DFE6E3] bg-[#F8F6F1] flex items-end">
+      <article className="relative isolate h-full min-h-[340px] sm:min-h-[380px] rounded-2xl overflow-hidden border border-[#DFE6E3] bg-[#F8F6F1] flex items-end justify-end">
         <img src={item.placeholderImage.src} alt={item.placeholderImage.alt[locale]} className="absolute inset-0 -z-10 w-full h-full object-cover object-center" loading="lazy" />
-        <div className="relative p-6 sm:p-8 max-w-[78%] sm:max-w-[55%] space-y-3">
-          <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-[#006D79]">{t.results.featuredLabel}</span>
-          <h3 className="text-2xl sm:text-3xl font-bold leading-tight text-[#0D3442]">{item.name[locale]}</h3>
-          <p className="text-sm leading-relaxed text-[#36515A]">{item.description[locale]}</p>
-          <p className="text-xs text-[#596C73]">{locale === 'es' ? 'Imagen ilustrativa' : 'Illustrative image'}</p>
-          <a href={instagramHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-[#006D79] underline underline-offset-4"><Instagram className="w-4 h-4" aria-hidden="true" />{t.results.viewDetail}<ExternalLink className="w-3.5 h-3.5" aria-hidden="true" /></a>
+        <div className="relative p-6 sm:p-8 w-[78%] sm:w-[55%] space-y-3 text-left [text-shadow:0_1px_3px_rgba(0,0,0,0.85),0_2px_8px_rgba(0,0,0,0.55)]">
+          <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-white">{t.results.featuredLabel}</span>
+          <h3 className="text-2xl sm:text-3xl font-bold leading-tight text-white">{item.name[locale]}</h3>
+          <p className="text-sm leading-relaxed text-white font-medium">{item.description[locale]}</p>
+          <p className="text-xs text-white">{locale === 'es' ? 'Imagen ilustrativa' : 'Illustrative image'}</p>
+          <a href={instagramHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-white underline underline-offset-4"><Instagram className="w-4 h-4" aria-hidden="true" />{t.results.viewDetail}<ExternalLink className="w-3.5 h-3.5" aria-hidden="true" /></a>
         </div>
       </article>
     );
