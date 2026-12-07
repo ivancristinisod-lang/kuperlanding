@@ -15,8 +15,8 @@ export const es: TranslationDictionary = {
   },
   hero: {
     kicker: 'MEDICINA ESTÉTICA · CÓRDOBA',
-    titleLine1: 'La mejor versión de vos.',
-    titleLine2: 'Sin dejar de ser vos.',
+    titleLine1: 'Cuidamos tu estética,',
+    titleLine2: 'pero sobre todo tu salud.',
     slogan: 'Cuidamos tu estética, pero sobre todo tu salud.',
     description:
       'En KUPER Medicina Estética brindamos tratamientos personalizados, criterio médico y una atención de confianza.',
