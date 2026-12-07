@@ -44,10 +44,6 @@ export function HeroSection() {
                 </span>
               </h1>
 
-              <p className="border-l-2 border-[#008B99] pl-3.5 text-[16.5px] sm:text-[18.5px] font-semibold italic text-[#0D3442] leading-snug max-w-lg">
-                {t.hero.slogan}
-              </p>
-
               <p className="text-[15.5px] sm:text-[17px] leading-relaxed text-[#596C73] max-w-lg">
                 {t.hero.description}
               </p>
