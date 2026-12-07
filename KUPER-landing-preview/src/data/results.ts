@@ -40,7 +40,7 @@ export const resultsData: ResultCaseItem[] = [
     beforeImage: null,
     afterImage: null,
     coverImage: null,
-    placeholderImage: { ...assets.results.lipsExperience, isProvisionalMock: true, alt: { es: 'Imagen ilustrativa provisional de labios', en: 'Provisional illustrative lip image' } },
+    placeholderImage: { ...assets.treatments.deepFacialCleansing, src: '/images/brand/treatments-banner.png', alt: { es: 'Imagen ilustrativa de cuidado facial', en: 'Illustrative facial care image' } },
     instagramUrl: siteConfig.instagramUrl,
     date: null,
     name: {
@@ -122,9 +122,9 @@ export const resultsData: ResultCaseItem[] = [
     },
   },
   {
-    id: 'experiencia-eliminacion-verrugas',
+    id: 'experiencia-relleno-labios',
     order: 5,
-    category: 'laser',
+    category: 'facial',
     isFeatured: false,
     isPublished: true,
     isProvisional: false,
@@ -132,16 +132,16 @@ export const resultsData: ResultCaseItem[] = [
     beforeImage: null,
     afterImage: null,
     coverImage: null,
-    placeholderImage: assets.results.wartRemovalExperience,
+    placeholderImage: assets.results.lipsExperience,
     instagramUrl: null,
     date: null,
     name: {
-      es: 'Eliminación de verrugas',
-      en: 'Wart removal',
+      es: 'Relleno de labios',
+      en: 'Lip enhancement',
     },
     description: {
-      es: 'Procedimiento preciso y ambulatorio para retirar lesiones cutáneas de forma segura.',
-      en: 'Precise outpatient removal of skin lesions designed for gentle, safe healing.',
+      es: 'Definición, hidratación y volumen sutil con ácido hialurónico, respetando la armonía natural del rostro.',
+      en: 'Subtle definition, hydration and volume with hyaluronic acid, respecting natural facial harmony.',
     },
   },
 ];
