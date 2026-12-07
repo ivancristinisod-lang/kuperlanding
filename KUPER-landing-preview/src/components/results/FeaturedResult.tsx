@@ -18,7 +18,7 @@ export function FeaturedResult({ item }: FeaturedResultProps) {
     return (
       <article className="relative isolate h-full min-h-[340px] sm:min-h-[380px] rounded-2xl overflow-hidden border border-[#DFE6E3] bg-[#F8F6F1] flex items-end">
         <img src={item.placeholderImage.src} alt={item.placeholderImage.alt[locale]} className="absolute inset-0 -z-10 w-full h-full object-cover object-center" loading="lazy" />
-        <div className="relative m-4 sm:m-5 p-5 rounded-xl bg-[#F8F6F1] max-w-[78%] sm:max-w-[55%] space-y-3">
+        <div className="relative p-6 sm:p-8 max-w-[78%] sm:max-w-[55%] space-y-3">
           <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-[#006D79]">{t.results.featuredLabel}</span>
           <h3 className="text-2xl sm:text-3xl font-bold leading-tight text-[#0D3442]">{item.name[locale]}</h3>
           <p className="text-sm leading-relaxed text-[#36515A]">{item.description[locale]}</p>
