@@ -14,6 +14,22 @@ export function FeaturedResult({ item }: FeaturedResultProps) {
   const hasRealCover = Boolean(item.coverImage && item.hasPatientConsent);
   const instagramHref = item.instagramUrl || siteConfig.instagramUrl;
 
+  if (item.id === 'experiencia-eliminacion-arrugas' && item.placeholderImage) {
+    return (
+      <article className="relative isolate h-full min-h-[300px] sm:min-h-[340px] rounded-2xl overflow-hidden border border-[#DFE6E3] bg-[#F8F6F1] flex items-center">
+        <img src={item.placeholderImage.src} alt={item.placeholderImage.alt[locale]} className="absolute inset-0 -z-20 w-full h-full object-cover object-right" loading="lazy" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#F8F6F1] via-[#F8F6F1]/95 to-[#F8F6F1]/15" />
+        <div className="p-6 sm:p-8 w-[76%] sm:w-[62%] space-y-4">
+          <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-[#006D79]">{t.results.featuredLabel}</span>
+          <h3 className="text-2xl sm:text-3xl font-bold leading-tight text-[#0D3442]">{item.name[locale]}</h3>
+          <p className="text-sm leading-relaxed text-[#36515A]">{item.description[locale]}</p>
+          <p className="text-xs text-[#596C73]">{locale === 'es' ? 'Imagen ilustrativa' : 'Illustrative image'}</p>
+          <a href={instagramHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-[#006D79] underline underline-offset-4"><Instagram className="w-4 h-4" aria-hidden="true" />{t.results.viewDetail}<ExternalLink className="w-3.5 h-3.5" aria-hidden="true" /></a>
+        </div>
+      </article>
+    );
+  }
+
   return (
     <article className="h-full rounded-2xl bg-white border border-[#DFE6E3] overflow-hidden grid grid-cols-1 sm:grid-cols-2 items-center">
       {/* Fotografía independiente, sin recortes forzados ni fundidos */}
