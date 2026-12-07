@@ -16,9 +16,9 @@ export function FeaturedResult({ item }: FeaturedResultProps) {
 
   if (item.id === 'experiencia-eliminacion-arrugas' && item.placeholderImage) {
     return (
-      <article className="h-full rounded-2xl overflow-hidden border border-[#DFE6E3] bg-[#F8F6F1] grid grid-cols-1 sm:grid-cols-2 items-center">
-        <img src={item.placeholderImage.src} alt={item.placeholderImage.alt[locale]} className="w-full h-auto max-h-[340px] object-contain sm:order-last" loading="lazy" />
-        <div className="p-6 sm:p-7 space-y-4">
+      <article className="relative isolate h-full min-h-[340px] sm:min-h-[380px] rounded-2xl overflow-hidden border border-[#DFE6E3] bg-[#F8F6F1] flex items-end">
+        <img src={item.placeholderImage.src} alt={item.placeholderImage.alt[locale]} className="absolute inset-0 -z-10 w-full h-full object-cover object-center" loading="lazy" />
+        <div className="relative m-4 sm:m-5 p-5 rounded-xl bg-[#F8F6F1] max-w-[78%] sm:max-w-[55%] space-y-3">
           <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-[#006D79]">{t.results.featuredLabel}</span>
           <h3 className="text-2xl sm:text-3xl font-bold leading-tight text-[#0D3442]">{item.name[locale]}</h3>
           <p className="text-sm leading-relaxed text-[#36515A]">{item.description[locale]}</p>
