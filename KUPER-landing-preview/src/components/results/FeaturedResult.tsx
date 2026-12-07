@@ -15,50 +15,42 @@ export function FeaturedResult({ item }: FeaturedResultProps) {
   const instagramHref = item.instagramUrl || siteConfig.instagramUrl;
 
   return (
-    <article className="relative h-full min-h-[296px] sm:min-h-[340px] rounded-2xl bg-[#F0ECE3] border border-[#DFE6E3] shadow-xs overflow-hidden flex flex-col justify-between">
-      {/* Fotografía derecha con fundido suave hacia el bloque editorial */}
-      <div className="sm:absolute sm:inset-y-0 sm:right-0 sm:w-[58%] h-[200px] sm:h-auto relative">
+    <article className="h-full rounded-2xl bg-white border border-[#DFE6E3] overflow-hidden grid grid-cols-1 sm:grid-cols-2 items-center">
+      {/* Fotografía independiente, sin recortes forzados ni fundidos */}
+      <div className="relative order-first sm:order-last p-4 sm:pl-0 sm:p-5">
         {hasRealCover && item.coverImage ? (
           <img
             src={item.coverImage}
             alt={item.name[locale]}
             loading="lazy"
             referrerPolicy="no-referrer"
-            className="w-full h-full object-cover object-center"
+            className="w-full aspect-square max-h-[280px] object-contain rounded-xl bg-[#F8F6F1]"
           />
         ) : item.placeholderImage ? (
           <ImageWithFallback
             asset={item.placeholderImage}
             locale={locale}
-            className="w-full h-full"
+            className="w-full aspect-square max-h-[280px] rounded-xl overflow-hidden"
           />
         ) : (
           <ImagePlaceholder
             title={item.name[locale]}
             subtitle={t.results.pendingMaterialNote}
             categoryLabel={t.results.featuredLabel}
-            className="w-full h-full"
+            className="w-full aspect-square max-h-[280px] rounded-xl overflow-hidden"
           />
         )}
 
-        <div
-          aria-hidden="true"
-          className="hidden sm:block absolute inset-y-0 left-0 w-[30%] bg-gradient-to-r from-[#F0ECE3] via-[#F0ECE3]/75 to-transparent pointer-events-none"
-        />
-        <div
-          aria-hidden="true"
-          className="sm:hidden absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#F0ECE3] to-transparent pointer-events-none"
-        />
       </div>
 
       {/* Contenido editorial izquierdo */}
-      <div className="relative z-10 sm:max-w-[52%] p-6 sm:p-7 flex-1 flex flex-col justify-between gap-4">
+      <div className="p-5 pt-1 sm:p-6 flex flex-col justify-center gap-5">
         <div className="space-y-3">
-          <span className="inline-block rounded-md bg-white/90 border border-[#DFE6E3]/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#006D79]">
+          <span className="inline-block text-[10px] font-semibold uppercase tracking-[0.12em] text-[#006D79]">
             {t.results.featuredLabel}
           </span>
 
-          <h3 className="text-[24px] sm:text-[26px] font-bold text-[#0D3442] leading-[1.12]">
+          <h3 className="text-[23px] sm:text-[26px] font-bold text-[#0D3442] leading-[1.12]">
             {item.name[locale]}
           </h3>
 
@@ -66,7 +58,6 @@ export function FeaturedResult({ item }: FeaturedResultProps) {
             {item.description[locale]}
           </p>
 
-          <div className="w-8 h-[2px] bg-[#008B99]/80" aria-hidden="true" />
         </div>
 
         <div className="pt-1 flex flex-wrap items-center gap-3">
