@@ -22,7 +22,6 @@ export function FeaturedResult({ item }: FeaturedResultProps) {
           <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-white">{t.results.featuredLabel}</span>
           <h3 className="text-2xl sm:text-3xl font-bold leading-tight text-white">{item.name[locale]}</h3>
           <p className="text-sm leading-relaxed text-white font-medium">{item.description[locale]}</p>
-          <p className="text-xs text-white">{locale === 'es' ? 'Imagen ilustrativa' : 'Illustrative image'}</p>
           <a href={instagramHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-white underline underline-offset-4"><Instagram className="w-4 h-4" aria-hidden="true" />{t.results.viewDetail}<ExternalLink className="w-3.5 h-3.5" aria-hidden="true" /></a>
         </div>
       </article>
