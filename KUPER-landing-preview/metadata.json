@@ -1,0 +1,8 @@
+{
+  "name": "KUPER Medicina Estética",
+  "description": "Centro de medicina estética en Nueva Córdoba, Córdoba, Argentina. Tratamientos personalizados, criterio médico y enfoque natural.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
