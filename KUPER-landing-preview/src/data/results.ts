@@ -40,7 +40,7 @@ export const resultsData: ResultCaseItem[] = [
     beforeImage: null,
     afterImage: null,
     coverImage: null,
-    placeholderImage: { ...assets.treatments.deepFacialCleansing, src: '/images/brand/treatments-banner.png', alt: { es: 'Imagen ilustrativa de cuidado facial', en: 'Illustrative facial care image' } },
+    placeholderImage: { ...assets.results.wartRemovalExperience, isProvisionalMock: true },
     instagramUrl: siteConfig.instagramUrl,
     date: null,
     name: {
