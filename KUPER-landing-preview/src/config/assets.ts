@@ -117,8 +117,8 @@ export const assets = {
     noseContouring: {
       src: '/src/assets/images/treatment_nose_profile_1796654752355.jpg',
       alt: {
-        es: 'Rinomodelación y armonización del perfil nasal en KUPER Medicina Estética',
-        en: 'Non-surgical nose contouring at KUPER Medicina Estética',
+        es: 'Imagen de perfil nasal para rinoplastia',
+        en: 'Nasal profile image for rhinoplasty',
       },
       aspectRatio: '4 / 3',
       objectFit: 'cover',
@@ -197,8 +197,8 @@ export const assets = {
     rhinoplastyExperience: {
       src: '/images/brand/exp-rinoplastia.png',
       alt: {
-        es: 'Imagen de perfil nasal para rinomodelación',
-        en: 'Nasal profile image for non-surgical nose contouring',
+        es: 'Imagen de perfil nasal para rinoplastia',
+        en: 'Nasal profile image for rhinoplasty',
       },
       aspectRatio: '16 / 10',
       objectFit: 'cover',
