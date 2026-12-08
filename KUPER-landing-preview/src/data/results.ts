@@ -90,12 +90,12 @@ export const resultsData: ResultCaseItem[] = [
     instagramUrl: null,
     date: null,
     name: {
-      es: 'Rinomodelación',
-      en: 'Non-surgical nose contouring',
+      es: 'Rinoplastia',
+      en: 'Rhinoplasty',
     },
     description: {
-      es: 'Armonización del perfil nasal sin cirugía, evaluada según tus facciones.',
-      en: 'Non-surgical nasal profile balance tailored to your facial features.',
+      es: 'Cirugía orientada a modificar la forma y el perfil de la nariz, según una evaluación médica individual.',
+      en: 'Surgery aimed at reshaping the nose and its profile, based on an individual medical assessment.',
     },
   },
   {
