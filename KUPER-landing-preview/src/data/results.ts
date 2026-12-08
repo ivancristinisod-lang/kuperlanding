@@ -32,7 +32,7 @@ export const resultsData: ResultCaseItem[] = [
   {
     id: 'experiencia-eliminacion-arrugas',
     order: 1,
-    category: 'facial',
+    category: 'laser',
     isFeatured: true,
     isPublished: true,
     isProvisional: true,
@@ -44,12 +44,12 @@ export const resultsData: ResultCaseItem[] = [
     instagramUrl: siteConfig.instagramUrl,
     date: null,
     name: {
-      es: 'Eliminación de arrugas',
-      en: 'Wrinkle reduction',
+      es: 'Eliminación de verrugas',
+      en: 'Wart removal',
     },
     description: {
-      es: 'Tratamiento orientado a suavizar líneas de expresión y arrugas, preservando la naturalidad del rostro.',
-      en: 'Treatment focused on softening expression lines and wrinkles while preserving facial naturalness.',
+      es: 'Evaluación médica de la lesión cutánea y tratamiento personalizado según sus características.',
+      en: 'Medical assessment of the skin lesion and individualized treatment based on its characteristics.',
     },
   },
   {
@@ -90,12 +90,12 @@ export const resultsData: ResultCaseItem[] = [
     instagramUrl: null,
     date: null,
     name: {
-      es: 'Rinoplastia',
-      en: 'Rhinoplasty',
+      es: 'Rinomodelación',
+      en: 'Non-surgical nose contouring',
     },
     description: {
-      es: 'Armonización nasal personalizada para equilibrar tus facciones con naturalidad.',
-      en: 'Personalized nasal balancing tailored to harmonize with your natural features.',
+      es: 'Armonización del perfil nasal sin cirugía, evaluada según tus facciones.',
+      en: 'Non-surgical nasal profile balance tailored to your facial features.',
     },
   },
   {
