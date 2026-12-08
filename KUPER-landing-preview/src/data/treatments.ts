@@ -60,16 +60,16 @@ export const treatmentsData: TreatmentItem[] = [
     isProvisional: false,
     image: assets.treatments.noseContouring,
     name: {
-      es: 'Rinomodelación',
-      en: 'Non-surgical nose contouring',
+      es: 'Rinoplastia',
+      en: 'Rhinoplasty',
     },
     shortDescription: {
-      es: 'Armonización del perfil nasal sin cirugía, evaluada según tus facciones.',
-      en: 'Non-surgical nasal profile balance tailored to your facial features.',
+      es: 'Cirugía orientada a modificar la forma y el perfil de la nariz, según una evaluación médica individual.',
+      en: 'Surgery aimed at reshaping the nose and its profile, based on an individual medical assessment.',
     },
     extendedDescription: {
-      es: 'Técnica estética sin cirugía que permite suavizar irregularidades del dorso nasal o equilibrar la proyección de la punta mediante microaplicaciones precisas. Requiere evaluación anatómica previa con la Dra. Eve para confirmar su indicación.',
-      en: 'Non-surgical aesthetic technique that softens subtle dorsal irregularities and balances nasal projection through precise micro-applications after an in-person anatomical assessment.',
+      es: 'Procedimiento quirúrgico que puede modificar el dorso, la punta y las proporciones de la nariz. Su indicación, técnica, riesgos y recuperación deben evaluarse en consulta con un profesional habilitado.',
+      en: 'A surgical procedure that can reshape the nasal bridge, tip and proportions. Suitability, technique, risks and recovery must be assessed by a qualified professional.',
     },
   },
   {
