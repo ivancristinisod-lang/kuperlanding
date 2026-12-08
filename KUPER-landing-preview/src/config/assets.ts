@@ -197,8 +197,8 @@ export const assets = {
     rhinoplastyExperience: {
       src: '/images/brand/exp-rinoplastia.png',
       alt: {
-        es: 'Experiencia de rinoplastia en KUPER Medicina Estética',
-        en: 'Rhinoplasty experience at KUPER Medicina Estética',
+        es: 'Imagen de perfil nasal para rinomodelación',
+        en: 'Nasal profile image for non-surgical nose contouring',
       },
       aspectRatio: '16 / 10',
       objectFit: 'cover',
